@@ -47,11 +47,29 @@ FluxScene contains RGB-D sequences with transient disturbances and persistent sc
 
 Click a preview to open the full-resolution MP4. The animated previews are compressed for quick viewing.
 
-<div align="center">
-  <h3>Demo 1</h3>
-  <a href="assets/video01.mp4">
-    <img src="assets/video01.gif" width="100%">
-  </a>
-  <p><a href="assets/video01.mp4">Download MP4</a></p>
-</div>
+
+| Demo 1 |
+| :---: |
+| [![Demo 1 preview](assets/video01.gif)](assets/video01.mp4) |
+| [Download MP4](assets/video01.mp4) |
+
+| Demo 2 |
+| :---: |
+| [![Demo 2 preview](assets/video02.gif)](assets/video02.mp4) |
+| [Download MP4](assets/video02.mp4) |
+
+| Demo 3 |
+| :---: |
+| [![Demo 3 preview](assets/video03.gif)](assets/video03.mp4) |
+| [Download MP4](assets/video03.mp4) |
+
+| Demo 4 |
+| :---: |
+| [![Demo 4 preview](assets/video04.gif)](assets/video04.mp4) |
+| [Download MP4](assets/video04.mp4) |
+
+| Demo 5 |
+| :---: |
+| [![Demo 5 preview](assets/video05.gif)](assets/video05.mp4) |
+| [Download MP4](assets/video05.mp4) |
 
