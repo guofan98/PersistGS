@@ -13,7 +13,7 @@
 - [ ] Paper
 - [ ] Source code
 - [ ] FluxScene dataset
-- [ ] Installation and usage instructions
+
 
 The source code and dataset will be released upon 
 paper acceptance.
