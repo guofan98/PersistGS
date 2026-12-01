@@ -20,7 +20,7 @@ PersistGS detects change and motion, updates Gaussians in persistent change regi
 
 Comparison on FluxScene scenes. The columns show the input, competing methods, PersistGS, and ground truth.
 
-![FluxScene qualitative comparison](assets/FluxScene_row5_cropped.png)
+![FluxScene qualitative comparison](assets/FluxScene_row5_grid.png)
 
 ## FluxScene Dataset
 
