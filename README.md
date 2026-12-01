@@ -1,75 +1,52 @@
-
-<div align="center">
-
 # PersistGS: Persistence-Aware Gaussian Mapping in Changing Environments
 
+PersistGS is a Gaussian mapping framework for environments with both transient motion and persistent scene changes. It uses change and motion cues from continuous RGB-D observations to keep a static Gaussian map up to date, then refines the map with valid observations across frames.
 
+**Code and dataset release:** The source code and FluxScene dataset will be released after paper acceptance.
 
-Affiliation
+## Motivation
 
-[![arXiv](https://img.shields.io/badge/arXiv-Paper-b31b1b.svg)](https://arxiv.org/abs/XXXX.XXXXX)
-![Code](https://img.shields.io/badge/Code-Coming%20Soon-blue)
-![Dataset](https://img.shields.io/badge/Dataset-Coming%20Soon-green)
+Dynamic objects may briefly obstruct a scene, while moved or newly placed objects can change it permanently. An up-to-date map must distinguish these cases.
 
-<img src="assets/teaser.png" width="100%">
+![Motivation: transient motion and persistent scene changes](assets/motivation.png)
 
-</div>
+## Method Overview
 
-## Overview
+PersistGS detects change and motion, updates Gaussians in persistent change regions, and performs offline refinement with valid multi-frame observations.
 
-PersistGS is an online Gaussian mapping framework 
-that jointly handles transient dynamic disturbances 
-and persistent scene changes in evolving environments.
+![PersistGS framework overview](assets/overview.png)
 
-By integrating change and motion detection on incoming 
-RGB-D observations, PersistGS filters out transient 
-disturbances while incorporating persistent scene changes 
-to maintain an up-to-date static 3D Gaussian map. 
-An offline refinement stage further improves reconstruction 
-quality by leveraging valid multi-frame observations.
+## Qualitative Results
 
-## News
+Comparison on FluxScene scenes. The columns show the input, competing methods, PersistGS, and ground truth.
 
-- **2026.12** — Our paper is available on arXiv!
-
-## Method
-
-<p align="center">
-  <img src="assets/framework.png" width="100%">
-</p>
+![FluxScene qualitative comparison](assets/FluxScene_row5.png)
 
 ## FluxScene Dataset
 
-We introduce **FluxScene**, a new benchmark for online 
-Gaussian mapping in changing environments, featuring both 
-transient dynamic disturbances and persistent scene changes 
-in continuous RGB-D observations.
+FluxScene contains RGB-D sequences with transient disturbances and persistent scene changes, together with ground-truth views of the latest static scene.
 
-<p align="center">
-  <img src="assets/dataset.png" width="100%">
-</p>
+![FluxScene dataset examples](assets/dataset.png)
 
-## Release Plan
+## Demo Videos
 
-- [x] Paper
-- [ ] Source code
-- [ ] FluxScene dataset
-- [ ] Installation and usage instructions
+Click a preview to open the full-resolution MP4. The animated previews are compressed for quick viewing.
 
-The source code and dataset will be released upon 
-paper acceptance.
+| Demo 1 | Demo 2 |
+| :---: | :---: |
+| [![Demo 1 preview](assets/video01.gif)](assets/video01.mp4) | [![Demo 2 preview](assets/video02.gif)](assets/video02.mp4) |
+| [Download MP4](assets/video01.mp4) | [Download MP4](assets/video02.mp4) |
 
-## Citation
+| Demo 3 | Demo 4 |
+| :---: | :---: |
+| [![Demo 3 preview](assets/video03.gif)](assets/video03.mp4) | [![Demo 4 preview](assets/video04.gif)](assets/video04.mp4) |
+| [Download MP4](assets/video03.mp4) | [Download MP4](assets/video04.mp4) |
 
-If you find our work useful, please consider citing:
+| Demo 5 |
+| :---: |
+| [![Demo 5 preview](assets/video05.gif)](assets/video05.mp4) |
+| [Download MP4](assets/video05.mp4) |
 
-```bibtex
-@article{persistgs2026,
-  title   = {Your Full Paper Title},
-  author  = {Author 1 and Author 2 and Author 3},
-  journal = {arXiv preprint arXiv:XXXX.XXXXX},
-  year    = {2026}
-}
-```
+## Code Release
 
-
+The source code and dataset will be released upon paper acceptance.
