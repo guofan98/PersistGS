@@ -2,9 +2,11 @@
   
 # PersistGS: Persistence-Aware Gaussian Mapping in Changing Environments
 
-![[arXiv](https://img.shields.io/badge/arXiv-Paper-b31b1b.svg)]
+![arXiv](https://img.shields.io/badge/arXiv-Coming%20Soon-b31b1b.svg)
 ![Code](https://img.shields.io/badge/Code-Coming%20Soon-blue)
 ![Dataset](https://img.shields.io/badge/Dataset-Coming%20Soon-green)
+
+</div>
 
 ## Release Plan
 
