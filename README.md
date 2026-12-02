@@ -2,7 +2,7 @@
   
 # PersistGS: Persistence-Aware Gaussian Mapping in Changing Environments
 
-![arXiv](https://img.shields.io/badge/arXiv-Coming%20Soon-b31b1b.svg)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.01364-b31b1b.svg)](https://arxiv.org/abs/2612.01364)
 ![Code](https://img.shields.io/badge/Code-Coming%20Soon-blue)
 ![Dataset](https://img.shields.io/badge/Dataset-Coming%20Soon-green)
 
@@ -10,7 +10,7 @@
 
 ## Release Plan
 
-- [ ] Paper
+- [x] Paper
 - [ ] Source code
 - [ ] FluxScene dataset
 
